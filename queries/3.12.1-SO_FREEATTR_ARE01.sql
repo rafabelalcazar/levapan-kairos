@@ -1,0 +1,1 @@
+select distinct region as ATTRIB, region as DESCR FROM [IALEVAPAN_QA].[dbo].[dimRegion]
